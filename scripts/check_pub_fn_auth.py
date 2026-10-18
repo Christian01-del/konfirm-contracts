@@ -8,6 +8,8 @@ import pathlib
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB_FN = re.compile(r"^\s*pub fn (\w+)")
 AUTH_CALL = re.compile(r"\brequire_(auth|signer|admin)\b")
